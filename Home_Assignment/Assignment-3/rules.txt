@@ -1,0 +1,6 @@
+1.All the programs should have initial doc string comment (‘’’ description of program‘’’) mentioning what your program will do.
+2.Try to maintain single/multi-line comments in the place where needed to make the program understandable.
+3.Maintain proper indention and newline spaces to increase the readability of the program.
+4.The deliverable are 2 type of files (a single word file and multiple python program files): 
+a)Separate python program files with .py extension (e.g. program_name.py). Provide a relevant name to your program file on the basis of functionality of the program.
+b)A word file describing the working of all the programs according to their number. The details required in this is the description of program, screenshot of the testing (input given and output obtained in the execution environment such as IDLE or Command prompt or terminal whichever you prefer.). It is preferred that you work with multiple inputs and outputs.
